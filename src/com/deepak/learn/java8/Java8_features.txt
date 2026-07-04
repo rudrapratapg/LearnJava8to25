@@ -1,0 +1,34 @@
+Java 8
+-> New changes that came to java 8 was bcz of technology advancements that came because of multicore processors.
+-> To make use of multi-cores we needed threads
+
+With Java 8 we will be able to write the functional programming code using the new Functional concept, which will help you to simplify the concurrency operations,
+which will make use of the multiple processors. 
+
+Functional Programming
+-> Helps in creating immutable objects which is going to solve a lot of problems in the java app.
+-> Think about it, mutable objects are the source of many errors in java, 
+    and functional programming highly discourage mutating an object 
+    and functional programming is going to let you write concise and readable code
+    It will let you use functions or methods as first class citizens
+        What does it mean? 
+        It means that functional programming is going to let you create a function and assign that functionality to a variable,
+        and pass it around as like method parameters,
+        this was never possible before Java 8
+        
+    Java 8 will let you write the code in declarative way rather than imperative way
+    
+    # Imperative style of programming
+    -> focuses on how to get the result we want
+    -> This style embraces on changing the object's state to achieve which is nothing but mutating an object and getting the desired result.
+    -> To get the result, we define list of steps to achieve an objective, we code what needs to be done in each step
+    -> It is a concept used behind classic Object oriented programming style. 
+    
+    # Declarative programming
+    -> It does not bother on what result we want, or doesn't worry about how to get result.
+    -> This programming style embraces immutability.
+    -> This style of programming is analogous to SQL.
+        In SQL we request for data from tables but we don't care what is the algorithm to retrieve data from DB.
+    -> We will use the functions that come with the language.
+    
+Functional programming uses a concept called declarative programming
